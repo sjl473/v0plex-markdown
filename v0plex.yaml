@@ -1,0 +1,13 @@
+categories:
+  metadata:
+    name: "Git metadata examples"
+    path: "content/metadata"
+    articles:
+      - path: "git.md"
+        tags: ["Metadata", "Git"]
+      - path: "default.md"
+        tags: ["Metadata", "Default"]
+      - path: "omitted.md"
+        tags: ["Metadata", "Omitted"]
+      - path: "manual.md"
+        tags: ["Metadata", "Manual"]
