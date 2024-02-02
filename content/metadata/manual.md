@@ -10,3 +10,5 @@ authors:
 # Manual metadata
 
 Explicit dates and author arrays override Git history.
+
+Git history changes do not replace these manual values.
