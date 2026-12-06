@@ -48,16 +48,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, auctor feugiat consecte
 | Sed do eiusmod | $\int_0^1 x^2dx$ | 424242 | *tempor* | Incididunt ut labore et dolore |
 
 $$
-\begin{aligned}
-\mathcal{L}(x, y, z)
-  &= \int_{-\infty}^{\infty} e^{-(x-t)^2} f(t, y, z)\,dt
-     + \sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}
-       \frac{\partial^n}{\partial x^n}\left(e^{-x^2/2}\right) \\
-  &= \lim_{N\to\infty}\sum_{k=1}^{N}
-     \left[\frac{a_k x^2 + b_k y^2 + c_k z^2}{1 + k^2}
-     + \frac{\sin(kx)\cos(ky)e^{-kz}}{k^3}\right]
-     + \iiint_{\Omega}\nabla\cdot\mathbf{F}(x,y,z)\,dV.
-\end{aligned}
+a^2 + b^2 = c^2
 $$
 
 ## Lorem ipsum dolor sit amet
@@ -72,19 +63,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, dolor morbi morbi mi ul
 ## Consectetur adipiscing elit
 
 $$
-\mathbf{M} =
-\begin{bmatrix}
-\alpha_1 & \beta_1 & \gamma_1 & \delta_1 \\
-\alpha_2 & \beta_2 & \gamma_2 & \delta_2 \\
-\alpha_3 & \beta_3 & \gamma_3 & \delta_3 \\
-\alpha_4 & \beta_4 & \gamma_4 & \delta_4
-\end{bmatrix},
-\qquad
-\det(\mathbf{M}-\lambda\mathbf{I})
-= \lambda^4 - \operatorname{tr}(\mathbf{M})\lambda^3
-+ \sum_{i<j}\det(\mathbf{M}_{ij})\lambda^2
-- \sum_{i<j<k}\det(\mathbf{M}_{ijk})\lambda
-+ \det(\mathbf{M}) = 0.
+E = mc^2
 $$
 
 ## Sed do eiusmod tempor
@@ -171,17 +150,7 @@ classDiagram
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, orci enim hendrerit sed enim veniam volutpat pellentesque tortor ac ultrices nunc varius leo sit a blandit odio gravida neque tristique imperdiet libero vel quam ornare facilisi vitae lorem proin reprehenderit amet commodo risus eu nisl vulputate. Feugiat at quam tristique posuere leo ut enim dolor rutrum at justo in fermentum lobortis sapien risus gravida non sit non laborum et neque lectus. Pellentesque eget tellus phasellus nulla magna risus id aliquet platea accumsan amet vulputate orci deserunt sed tortor ac gravida proident et pretium pulvinar egestas cursus magna sed sit dignissim et. Vitae auctor nisi eros sed egestas velit condimentum nulla morbi id blandit commodo tristique sed convallis neque tellus pulvinar sed sit aliquam nibh tellus. Tortor eget ut viverra et orci quam magna suspendisse amet adipiscing aliquam sit ac amet nibh duis sint ultrices dapibus morbi cursus faucibus feugiat est in consequat at. Dignissim enim neque erat egestas nunc malesuada odio pellentesque urna senectus enim tempus eu dignissim purus mollit elit qui aliquet facilisis dui faucibus sed quam dignissim tellus quisque libero est eu scelerisque leo. Eget faucibus pellentesque egestas lorem pretium ultrices praesent massa blandit sapien amet diam arcu aute convallis curabitur sed et amet arcu vulputate a. Dolor nibh ultricies odio quam lectus aliquam lorem interdum amet non arcu in in sit eget leo elit orci urna aliquet quis in ultricies lorem. Condimentum in magna neque id elit feugiat ultrices vulputate facilisi orci consequat eleifend netus tellus vel tellus euismod adipiscing et malesuada amet dapibus in suspendisse nec dignissim.
 
 $$
-\begin{aligned}
-\oint_{\partial\Sigma}\mathbf{E}\cdot d\boldsymbol{\ell}
-  &= -\frac{d}{dt}\iint_{\Sigma}\mathbf{B}\cdot d\mathbf{S}, &
-\oint_{\partial\Sigma}\mathbf{B}\cdot d\boldsymbol{\ell}
-  &= \mu_0\iint_{\Sigma}\mathbf{J}\cdot d\mathbf{S}
-     + \mu_0\epsilon_0\frac{d}{dt}\iint_{\Sigma}\mathbf{E}\cdot d\mathbf{S}, \\
-\iint_{\partial V}\mathbf{E}\cdot d\mathbf{S}
-  &= \frac{1}{\epsilon_0}\iiint_V\rho\,dV, &
-\iint_{\partial V}\mathbf{B}\cdot d\mathbf{S}
-  &= 0.
-\end{aligned}
+x_n = x_0 + nd
 $$
 
 ## Id est laborum

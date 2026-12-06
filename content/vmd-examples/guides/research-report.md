@@ -103,16 +103,7 @@ classDiagram
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, dictum cursus consequat pharetra quis quisque magna augue viverra erat iaculis elit eget lacus nunc maecenas etiam in luctus fusce justo fermentum tincidunt risus id at augue sit eros consequat dui sit. Proin praesent in commodo mattis ut etiam cursus odio eu ullamcorper tellus cras nunc odio habitant feugiat quisque quis adipiscing dictum enim laoreet aliquam a elementum sit viverra enim. Consequat nam turpis elementum ut phasellus posuere rhoncus tortor curabitur at turpis turpis erat odio non et cursus sit nunc amet malesuada a nibh massa sit eleifend facilisis amet aliquet senectus dolor donec tempus dapibus convallis. Congue eu ac enim amet phasellus ac blandit congue cras pharetra pariatur non adipiscing id lorem venenatis in libero curabitur et lacus elit ornare. Elementum rhoncus in erat erat purus odio a vitae sit tempor amet et maecenas pellentesque non neque neque non porttitor dolor nostrud nulla diam pellentesque diam sed sed volutpat mattis non cursus diam dui. Euismod urna id luctus tellus fringilla lectus lectus amet in ornare rutrum nisl in amet vel pharetra commodo euismod neque suspendisse senectus vitae aliquet volutpat lorem faucibus non varius blandit aliquet nulla. Ultricies pellentesque aliquet nunc erat nisl magna massa velit nibh auctor ut enim feugiat purus phasellus tincidunt risus sapien ut volutpat fames. Sollicitudin non volutpat excepteur molestie varius turpis volutpat faucibus qui varius bibendum fames eu nulla curabitur purus nunc elit at porttitor quam ante pellentesque a at tristique massa elementum in. Vulputate non id elit anim deserunt dapibus non fringilla in integer sed volutpat quis praesent nisl dignissim volutpat feugiat in tempus sapien cursus pellentesque a phasellus sit ac egestas.
 
 $$
-\begin{aligned}
-\mathcal{L}(x, y, z)
-  &= \int_{-\infty}^{\infty} e^{-(x-t)^2} f(t, y, z)\,dt
-     + \sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}
-       \frac{\partial^n}{\partial x^n}\left(e^{-x^2/2}\right) \\
-  &= \lim_{N\to\infty}\sum_{k=1}^{N}
-     \left[\frac{a_k x^2 + b_k y^2 + c_k z^2}{1 + k^2}
-     + \frac{\sin(kx)\cos(ky)e^{-kz}}{k^3}\right]
-     + \iiint_{\Omega}\nabla\cdot\mathbf{F}(x,y,z)\,dV.
-\end{aligned}
+a^2 + b^2 = c^2
 $$
 
 ## Ullamco laboris nisi
@@ -192,17 +183,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, consequat mattis phasel
 ## Consectetur adipiscing elit
 
 $$
-\begin{aligned}
-\oint_{\partial\Sigma}\mathbf{E}\cdot d\boldsymbol{\ell}
-  &= -\frac{d}{dt}\iint_{\Sigma}\mathbf{B}\cdot d\mathbf{S}, &
-\oint_{\partial\Sigma}\mathbf{B}\cdot d\boldsymbol{\ell}
-  &= \mu_0\iint_{\Sigma}\mathbf{J}\cdot d\mathbf{S}
-     + \mu_0\epsilon_0\frac{d}{dt}\iint_{\Sigma}\mathbf{E}\cdot d\mathbf{S}, \\
-\iint_{\partial V}\mathbf{E}\cdot d\mathbf{S}
-  &= \frac{1}{\epsilon_0}\iiint_V\rho\,dV, &
-\iint_{\partial V}\mathbf{B}\cdot d\mathbf{S}
-  &= 0.
-\end{aligned}
+E = mc^2
 $$
 
 ## Id est laborum

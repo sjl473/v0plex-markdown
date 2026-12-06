@@ -27,19 +27,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, officia elementum fauci
 ## Consectetur adipiscing elit
 
 $$
-\mathbf{M} =
-\begin{bmatrix}
-\alpha_1 & \beta_1 & \gamma_1 & \delta_1 \\
-\alpha_2 & \beta_2 & \gamma_2 & \delta_2 \\
-\alpha_3 & \beta_3 & \gamma_3 & \delta_3 \\
-\alpha_4 & \beta_4 & \gamma_4 & \delta_4
-\end{bmatrix},
-\qquad
-\det(\mathbf{M}-\lambda\mathbf{I})
-= \lambda^4 - \operatorname{tr}(\mathbf{M})\lambda^3
-+ \sum_{i<j}\det(\mathbf{M}_{ij})\lambda^2
-- \sum_{i<j<k}\det(\mathbf{M}_{ijk})\lambda
-+ \det(\mathbf{M}) = 0.
+a^2 + b^2 = c^2
 $$
 
 ## Sed do eiusmod tempor
@@ -121,17 +109,7 @@ sequenceDiagram
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, quis convallis quis velit quam duis tortor blandit gravida elementum venenatis pellentesque in elit in lectus quis sed enim iaculis adipiscing nulla risus vitae accumsan purus sit donec. Aliquam ipsum vitae arcu lobortis malesuada arcu sagittis at in mollis diam nisl reprehenderit sed euismod morbi non aliquet aute felis faucibus turpis consectetur mattis amet turpis nunc ultrices id dolor sapien erat est porttitor orci. Sit adipiscing risus vestibulum sed sit eget metus enim neque a at neque sit auctor risus enim quam pharetra nunc ea ullamcorper neque et justo quis in justo purus laoreet quam scelerisque tellus sed nunc vulputate sit auctor. Sagittis sodales amet scelerisque erat non ultrices vestibulum aliqua ut proin a lacus massa ac metus dignissim vulputate blandit risus ut curabitur purus amet. Massa urna egestas curabitur consectetur odio venenatis purus risus amet nibh purus posuere felis tortor lectus aliquam consectetur sem adipiscing in senectus. Non netus molestie et quis amet condimentum ultricies venenatis nibh at turpis velit nulla adipiscing id tortor mauris aliquam eros iaculis do nunc. Sodales ultrices elementum tempor posuere sit id aliquam turpis aliquam morbi praesent tortor urna amet faucibus mollis donec tellus habitant donec sem faucibus diam mollit sit. Turpis massa morbi odio sit purus viverra nulla pulvinar pharetra lectus molestie ultricies odio risus non nunc aliquam id nulla ac blandit nunc tellus aliquam hendrerit quisque sagittis volutpat suspendisse orci sollicitudin. Sed nunc nec rutrum suspendisse aliquam feugiat tortor at adipiscing sint consectetur aliquet lorem risus convallis vitae elit risus donec enim laborum a dictum etiam nec etiam magna lectus quis mollis id est interdum in nulla scelerisque.
 
 $$
-\begin{aligned}
-\oint_{\partial\Sigma}\mathbf{E}\cdot d\boldsymbol{\ell}
-  &= -\frac{d}{dt}\iint_{\Sigma}\mathbf{B}\cdot d\mathbf{S}, &
-\oint_{\partial\Sigma}\mathbf{B}\cdot d\boldsymbol{\ell}
-  &= \mu_0\iint_{\Sigma}\mathbf{J}\cdot d\mathbf{S}
-     + \mu_0\epsilon_0\frac{d}{dt}\iint_{\Sigma}\mathbf{E}\cdot d\mathbf{S}, \\
-\iint_{\partial V}\mathbf{E}\cdot d\mathbf{S}
-  &= \frac{1}{\epsilon_0}\iiint_V\rho\,dV, &
-\iint_{\partial V}\mathbf{B}\cdot d\mathbf{S}
-  &= 0.
-\end{aligned}
+E = mc^2
 $$
 
 ## Ullamco laboris nisi
@@ -147,11 +125,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, semper egestas eu eget 
 
 ## Aliquip ex ea commodo
 
-![Lorem ipsum](../assets/architecture.svg)
+![Lorem ipsum](../../assets/architecture.svg)
 
-![Dolor sit amet](../assets/workflow.svg)
+![Dolor sit amet](../../assets/workflow.svg)
 
-![Consectetur elit](../assets/results.svg)
+![Consectetur elit](../../assets/results.svg)
 
 ::::post
 :::left
@@ -163,11 +141,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, ut erat condimentum ele
 :::
 :::right
 
-![Lorem architecture](../assets/architecture.svg)
+![Lorem architecture](../../assets/architecture.svg)
 
-![Lorem workflow](../assets/workflow.svg)
+![Lorem workflow](../../assets/workflow.svg)
 
-![Lorem results](../assets/results.svg)
+![Lorem results](../../assets/results.svg)
 
 :::
 ::::

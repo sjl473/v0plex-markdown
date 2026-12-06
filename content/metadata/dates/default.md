@@ -43,17 +43,7 @@ stateDiagram-v2
 ```
 
 $$
-\begin{aligned}
-\oint_{\partial\Sigma}\mathbf{E}\cdot d\boldsymbol{\ell}
-  &= -\frac{d}{dt}\iint_{\Sigma}\mathbf{B}\cdot d\mathbf{S}, &
-\oint_{\partial\Sigma}\mathbf{B}\cdot d\boldsymbol{\ell}
-  &= \mu_0\iint_{\Sigma}\mathbf{J}\cdot d\mathbf{S}
-     + \mu_0\epsilon_0\frac{d}{dt}\iint_{\Sigma}\mathbf{E}\cdot d\mathbf{S}, \\
-\iint_{\partial V}\mathbf{E}\cdot d\mathbf{S}
-  &= \frac{1}{\epsilon_0}\iiint_V\rho\,dV, &
-\iint_{\partial V}\mathbf{B}\cdot d\mathbf{S}
-  &= 0.
-\end{aligned}
+a^2 + b^2 = c^2
 $$
 
 ## Cupidatat non proident
@@ -104,16 +94,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, risus vitae justo gravi
 ## Consectetur adipiscing elit
 
 $$
-\begin{aligned}
-\mathcal{L}(x, y, z)
-  &= \int_{-\infty}^{\infty} e^{-(x-t)^2} f(t, y, z)\,dt
-     + \sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}
-       \frac{\partial^n}{\partial x^n}\left(e^{-x^2/2}\right) \\
-  &= \lim_{N\to\infty}\sum_{k=1}^{N}
-     \left[\frac{a_k x^2 + b_k y^2 + c_k z^2}{1 + k^2}
-     + \frac{\sin(kx)\cos(ky)e^{-kz}}{k^3}\right]
-     + \iiint_{\Omega}\nabla\cdot\mathbf{F}(x,y,z)\,dV.
-\end{aligned}
+E = mc^2
 $$
 
 ## Sed do eiusmod tempor
@@ -208,19 +189,7 @@ flowchart TD
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, auctor feugiat consectetur facilisis non egestas pharetra scelerisque sodales in dui eros eget quis risus auctor senectus eget fames aliquet tortor volutpat scelerisque arcu venenatis. Amet minim maecenas ut pretium vitae officia viverra tortor cursus ut nisi lacus sed fermentum egestas et dictum tempor diam vitae proin nibh rutrum egestas fermentum morbi in odio a. Aliquam nunc vulputate dolor volutpat aliquam faucibus tempor in eget deserunt sodales ipsum nulla in ac egestas id phasellus id arcu adipiscing duis diam nulla donec platea eget. Praesent auctor in varius velit at nibh ut orci vulputate nibh in facilisis lacinia voluptate aliquam feugiat cillum massa sagittis quis gravida quis elit dignissim. Nibh tincidunt at est risus enim in turpis viverra etiam id ultricies non lorem ac iaculis augue aenean senectus lectus nulla etiam maecenas pretium sit a amet dignissim lobortis pellentesque aliquam pellentesque ut id egestas turpis gravida nulla. Pellentesque sed amet nisl eget ipsum turpis sit urna enim feugiat ultricies gravida adipiscing ac ac semper tristique faucibus diam cras turpis dignissim accumsan lacinia sit vel. Blandit euismod lorem maecenas vulputate felis praesent blandit non id lobortis ultricies enim tortor turpis volutpat non volutpat aute et dolor vulputate elementum malesuada ac porttitor id dui in ultrices quis magna sit et lacus euismod aliquam. Dignissim enim gravida amet lorem vitae et at mauris diam scelerisque do velit id massa varius velit nec mattis facilisis ut sed scelerisque pellentesque ipsum ut quis et senectus dictum morbi ornare sem blandit scelerisque. Proin anim magna a sed faucibus lorem volutpat risus vitae risus proident diam vestibulum senectus eros sit nunc nec amet lobortis quam laborum congue augue lorem turpis ac mauris et quis massa purus.
 
 $$
-\mathbf{M} =
-\begin{bmatrix}
-\alpha_1 & \beta_1 & \gamma_1 & \delta_1 \\
-\alpha_2 & \beta_2 & \gamma_2 & \delta_2 \\
-\alpha_3 & \beta_3 & \gamma_3 & \delta_3 \\
-\alpha_4 & \beta_4 & \gamma_4 & \delta_4
-\end{bmatrix},
-\qquad
-\det(\mathbf{M}-\lambda\mathbf{I})
-= \lambda^4 - \operatorname{tr}(\mathbf{M})\lambda^3
-+ \sum_{i<j}\det(\mathbf{M}_{ij})\lambda^2
-- \sum_{i<j<k}\det(\mathbf{M}_{ijk})\lambda
-+ \det(\mathbf{M}) = 0.
+x_n = x_0 + nd
 $$
 
 ## Ullamco laboris nisi

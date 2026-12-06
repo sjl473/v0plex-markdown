@@ -102,19 +102,7 @@ classDiagram
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, ullamcorper ut magna commodo augue pulvinar odio suspendisse qui aliquam eget aliquam magna in cursus senectus erat lacus luctus amet odio tempus non eget vel imperdiet nibh elementum morbi habitant id diam eu rhoncus at ac senectus elementum. Sollicitudin a a irure sed quisque facilisis enim consectetur mattis in volutpat dapibus eiusmod aliquam quam venenatis praesent morbi aliquam feugiat et nam ornare justo quis. Ut purus eget urna sed amet fermentum massa eleifend gravida aliquet quisque condimentum odio amet id enim mattis massa voluptate mollis amet ac lectus luctus risus phasellus leo. Nulla cillum nulla enim at sed euismod nulla commodo placerat tincidunt sed venenatis dictum ultrices amet amet quam integer auctor urna sit non mattis. Risus luctus nisi phasellus aenean lacus dui faucibus a lacus at porttitor fermentum quis ut vulputate varius fermentum ac mauris fermentum tortor porttitor diam. Duis enim eleifend id gravida nunc eu metus nibh nibh bibendum mollit ac quam arcu nec lacus condimentum odio risus non sit tristique nulla quis non accumsan ut lacus elit erat egestas congue gravida arcu at minim quam. Velit ut blandit mauris a varius purus augue erat nostrud donec quis tortor dolore nunc vitae condimentum accumsan nulla ornare nibh non ea officia placerat quisque sed. Cras sunt duis varius et est placerat ut suspendisse nam quam laoreet pretium vel dignissim sagittis habitant massa interdum iaculis eget aliquam et in morbi rhoncus dignissim eget. Semper sollicitudin urna nisl massa diam interdum vitae viverra risus interdum purus sit ultrices purus vestibulum dignissim pellentesque magna duis morbi cursus mauris consectetur eleifend viverra in dictumst varius egestas at.
 
 $$
-\mathbf{M} =
-\begin{bmatrix}
-\alpha_1 & \beta_1 & \gamma_1 & \delta_1 \\
-\alpha_2 & \beta_2 & \gamma_2 & \delta_2 \\
-\alpha_3 & \beta_3 & \gamma_3 & \delta_3 \\
-\alpha_4 & \beta_4 & \gamma_4 & \delta_4
-\end{bmatrix},
-\qquad
-\det(\mathbf{M}-\lambda\mathbf{I})
-= \lambda^4 - \operatorname{tr}(\mathbf{M})\lambda^3
-+ \sum_{i<j}\det(\mathbf{M}_{ij})\lambda^2
-- \sum_{i<j<k}\det(\mathbf{M}_{ijk})\lambda
-+ \det(\mathbf{M}) = 0.
+a^2 + b^2 = c^2
 $$
 
 ## Ullamco laboris nisi
@@ -195,16 +183,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, orci nisi aliquet conse
 ## Consectetur adipiscing elit
 
 $$
-\begin{aligned}
-\mathcal{L}(x, y, z)
-  &= \int_{-\infty}^{\infty} e^{-(x-t)^2} f(t, y, z)\,dt
-     + \sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}
-       \frac{\partial^n}{\partial x^n}\left(e^{-x^2/2}\right) \\
-  &= \lim_{N\to\infty}\sum_{k=1}^{N}
-     \left[\frac{a_k x^2 + b_k y^2 + c_k z^2}{1 + k^2}
-     + \frac{\sin(kx)\cos(ky)e^{-kz}}{k^3}\right]
-     + \iiint_{\Omega}\nabla\cdot\mathbf{F}(x,y,z)\,dV.
-\end{aligned}
+E = mc^2
 $$
 
 ## Id est laborum

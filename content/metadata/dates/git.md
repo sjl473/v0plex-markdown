@@ -71,17 +71,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, semper id sed elementum
 ## Consectetur adipiscing elit
 
 $$
-\begin{aligned}
-\oint_{\partial\Sigma}\mathbf{E}\cdot d\boldsymbol{\ell}
-  &= -\frac{d}{dt}\iint_{\Sigma}\mathbf{B}\cdot d\mathbf{S}, &
-\oint_{\partial\Sigma}\mathbf{B}\cdot d\boldsymbol{\ell}
-  &= \mu_0\iint_{\Sigma}\mathbf{J}\cdot d\mathbf{S}
-     + \mu_0\epsilon_0\frac{d}{dt}\iint_{\Sigma}\mathbf{E}\cdot d\mathbf{S}, \\
-\iint_{\partial V}\mathbf{E}\cdot d\mathbf{S}
-  &= \frac{1}{\epsilon_0}\iiint_V\rho\,dV, &
-\iint_{\partial V}\mathbf{B}\cdot d\mathbf{S}
-  &= 0.
-\end{aligned}
+a^2 + b^2 = c^2
 $$
 
 ## Sed do eiusmod tempor
@@ -186,16 +176,7 @@ erDiagram
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, egestas cras pellentesque blandit in et eu turpis mi sit tempus pretium est faucibus in eu aliquip quis volutpat ultrices dignissim dictum habitasse non praesent elit non fermentum purus enim. Nibh tortor pellentesque aliquet urna et donec proin diam etiam rhoncus lorem at odio vulputate quis gravida scelerisque ante orci tortor pellentesque urna platea id etiam vitae ultrices massa tincidunt donec vel sit quis scelerisque. Turpis amet id ultrices vitae condimentum ut pharetra amet pretium nunc at quis sed enim habitant porttitor ultrices aliquet venenatis magna in id volutpat tortor a sodales id elementum. Id tincidunt in egestas mi netus lacus eu et pellentesque vulputate leo sit purus fusce in nunc id nullam ac pretium enim faucibus mi non ac neque integer. Pellentesque lorem aliquam diam sed orci scelerisque aliquam eleifend in et amet integer tempor mi condimentum duis elementum est eget lacus auctor. Erat sagittis arcu nunc suspendisse id maecenas vel velit urna vel id odio quis elit lorem fringilla et suspendisse mauris et magna velit vulputate id ornare tincidunt mi aliquam. Elementum sed eget nisl velit egestas rhoncus pharetra lectus cursus volutpat varius viverra a etiam aliquet fusce blandit tellus gravida iaculis ut sodales. Egestas dignissim massa duis mattis ac vel at eu lacus sed pulvinar magna arcu sapien lacus varius ultrices mollis ipsum euismod eiusmod ut scelerisque faucibus sollicitudin dictumst ultricies tempus enim morbi libero diam vel. Euismod massa massa ultrices in accumsan consectetur nulla enim nulla a morbi habitasse dolor dui elementum velit dolor bibendum nulla mi sagittis nulla laborum nunc ea ut viverra facilisis eu nibh at fusce tincidunt aliquam sed commodo ipsum.
 
 $$
-\begin{aligned}
-\mathcal{L}(x, y, z)
-  &= \int_{-\infty}^{\infty} e^{-(x-t)^2} f(t, y, z)\,dt
-     + \sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}
-       \frac{\partial^n}{\partial x^n}\left(e^{-x^2/2}\right) \\
-  &= \lim_{N\to\infty}\sum_{k=1}^{N}
-     \left[\frac{a_k x^2 + b_k y^2 + c_k z^2}{1 + k^2}
-     + \frac{\sin(kx)\cos(ky)e^{-kz}}{k^3}\right]
-     + \iiint_{\Omega}\nabla\cdot\mathbf{F}(x,y,z)\,dV.
-\end{aligned}
+E = mc^2
 $$
 
 ## Ullamco laboris nisi

@@ -51,16 +51,7 @@ sequenceDiagram
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, nullam pellentesque ac ex iaculis neque pretium ac tincidunt aenean dignissim consequat at elementum sit ac et faucibus arcu sodales adipiscing enim in. Dignissim tellus augue sodales integer in tellus elementum non nulla consequat sapien augue sed quis metus massa sodales varius sit pulvinar enim aliquam in in in enim congue scelerisque in tellus. Vitae vel auctor arcu tempus nunc eget mauris dolor rhoncus scelerisque sit in amet nunc scelerisque placerat cursus at in pretium mi nisi ullamcorper blandit dolor condimentum vulputate id. Sollicitudin scelerisque in convallis dignissim amet auctor neque phasellus massa at viverra viverra eiusmod lorem pulvinar id mi suspendisse sagittis etiam aliquam mollis augue laoreet magna sed quam at mauris tortor pellentesque velit quam dictum in ipsum non. Commodo purus non congue quis vel turpis consequat purus vel lacinia cras amet ultricies consectetur sed risus donec mattis hendrerit neque a egestas iaculis at nulla non laoreet hac suspendisse volutpat ac fringilla velit. Urna ac at at id sagittis aliquam tortor sed fames pellentesque lacinia urna sollicitudin non amet nec tellus amet volutpat sed malesuada aliquam amet arcu consequat sodales in at ac pretium in quam hendrerit pellentesque. Egestas turpis tortor pellentesque arcu eu ut et nisl blandit purus commodo dui aliquam praesent sit at at et at pretium diam sollicitudin ut. Maecenas nisl sed posuere massa dolor malesuada tellus pretium in urna augue in donec iaculis pretium erat quis lorem at morbi et mi donec pellentesque maecenas gravida donec. Justo elementum purus mollis semper dignissim risus enim diam vulputate eget consequat egestas at aliquam neque dui phasellus sit augue vitae fermentum non semper iaculis in non lacus tortor eu neque massa lectus sagittis mauris arcu scelerisque.
 
 $$
-\begin{aligned}
-\mathcal{L}(x, y, z)
-  &= \int_{-\infty}^{\infty} e^{-(x-t)^2} f(t, y, z)\,dt
-     + \sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}
-       \frac{\partial^n}{\partial x^n}\left(e^{-x^2/2}\right) \\
-  &= \lim_{N\to\infty}\sum_{k=1}^{N}
-     \left[\frac{a_k x^2 + b_k y^2 + c_k z^2}{1 + k^2}
-     + \frac{\sin(kx)\cos(ky)e^{-kz}}{k^3}\right]
-     + \iiint_{\Omega}\nabla\cdot\mathbf{F}(x,y,z)\,dV.
-\end{aligned}
+a^2 + b^2 = c^2
 $$
 
 ## Ullamco laboris nisi
@@ -136,19 +127,7 @@ classDiagram
 ```
 
 $$
-\mathbf{M} =
-\begin{bmatrix}
-\alpha_1 & \beta_1 & \gamma_1 & \delta_1 \\
-\alpha_2 & \beta_2 & \gamma_2 & \delta_2 \\
-\alpha_3 & \beta_3 & \gamma_3 & \delta_3 \\
-\alpha_4 & \beta_4 & \gamma_4 & \delta_4
-\end{bmatrix},
-\qquad
-\det(\mathbf{M}-\lambda\mathbf{I})
-= \lambda^4 - \operatorname{tr}(\mathbf{M})\lambda^3
-+ \sum_{i<j}\det(\mathbf{M}_{ij})\lambda^2
-- \sum_{i<j<k}\det(\mathbf{M}_{ijk})\lambda
-+ \det(\mathbf{M}) = 0.
+E = mc^2
 $$
 
 ## Cupidatat non proident
@@ -204,17 +183,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, nisl cras consequat urn
 ## Consectetur adipiscing elit
 
 $$
-\begin{aligned}
-\oint_{\partial\Sigma}\mathbf{E}\cdot d\boldsymbol{\ell}
-  &= -\frac{d}{dt}\iint_{\Sigma}\mathbf{B}\cdot d\mathbf{S}, &
-\oint_{\partial\Sigma}\mathbf{B}\cdot d\boldsymbol{\ell}
-  &= \mu_0\iint_{\Sigma}\mathbf{J}\cdot d\mathbf{S}
-     + \mu_0\epsilon_0\frac{d}{dt}\iint_{\Sigma}\mathbf{E}\cdot d\mathbf{S}, \\
-\iint_{\partial V}\mathbf{E}\cdot d\mathbf{S}
-  &= \frac{1}{\epsilon_0}\iiint_V\rho\,dV, &
-\iint_{\partial V}\mathbf{B}\cdot d\mathbf{S}
-  &= 0.
-\end{aligned}
+x_n = x_0 + nd
 $$
 
 ## Sed do eiusmod tempor

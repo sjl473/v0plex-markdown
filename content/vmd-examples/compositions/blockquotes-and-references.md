@@ -59,17 +59,7 @@ flowchart TD
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, tristique purus ornare sed fermentum ut pellentesque ante ut sem rhoncus nisl rhoncus urna commodo mauris risus consectetur nec id id diam enim gravida feugiat a sed sit aliquet libero egestas mattis adipiscing massa sed in. Dui iaculis et nunc quam eiusmod mi tortor tellus lectus arcu sint quam fusce fusce sagittis elit aliquam tempor sed in id dolore justo in elementum aute dignissim. Amet tempus quisque sed faucibus aliquam lectus quam habitant congue dapibus blandit tellus non quis luctus eu dolor justo velit viverra lacinia aenean aliquam. Quam sodales lorem mattis nunc sit et commodo scelerisque mi massa suspendisse vitae magna non imperdiet imperdiet pretium tortor in mauris fermentum condimentum ipsum nisi dictum morbi et odio eu purus enim fermentum mattis. Cras laoreet tortor proident enim ullamcorper potenti egestas et ut dui vulputate id pellentesque arcu egestas at sagittis ullamcorper cursus arcu sed rutrum fringilla id mattis tellus diam sit mauris eget. Nostrud interdum amet in commodo pretium donec sed ex consectetur eu lacinia egestas facilisi ac lacus mi non nec cursus diam faucibus non risus facilisi viverra. Tortor aliquam eu vitae mi pulvinar interdum eros enim duis orci mattis nec neque tortor ullamco in neque ac tellus egestas fringilla dolor egestas viverra orci ut. Faucibus dignissim risus ut mollit in eu in posuere non risus feugiat quisque et diam fames vitae lacus vitae justo adipiscing lacus cras mattis pretium nam sit consequat condimentum porttitor dignissim anim purus interdum laoreet sit platea. Faucibus integer aliquam sagittis ultrices tristique libero eu porttitor pellentesque id rhoncus ipsum convallis iaculis rutrum nec donec est consectetur scelerisque hendrerit consectetur risus augue sunt euismod nibh ultrices sollicitudin magna ut erat commodo erat cras et.
 
 $$
-\begin{aligned}
-\oint_{\partial\Sigma}\mathbf{E}\cdot d\boldsymbol{\ell}
-  &= -\frac{d}{dt}\iint_{\Sigma}\mathbf{B}\cdot d\mathbf{S}, &
-\oint_{\partial\Sigma}\mathbf{B}\cdot d\boldsymbol{\ell}
-  &= \mu_0\iint_{\Sigma}\mathbf{J}\cdot d\mathbf{S}
-     + \mu_0\epsilon_0\frac{d}{dt}\iint_{\Sigma}\mathbf{E}\cdot d\mathbf{S}, \\
-\iint_{\partial V}\mathbf{E}\cdot d\mathbf{S}
-  &= \frac{1}{\epsilon_0}\iiint_V\rho\,dV, &
-\iint_{\partial V}\mathbf{B}\cdot d\mathbf{S}
-  &= 0.
-\end{aligned}
+a^2 + b^2 = c^2
 $$
 
 ## Ullamco laboris nisi
@@ -109,19 +99,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, facilisi sagittis digni
 ## Consectetur adipiscing elit
 
 $$
-\mathbf{M} =
-\begin{bmatrix}
-\alpha_1 & \beta_1 & \gamma_1 & \delta_1 \\
-\alpha_2 & \beta_2 & \gamma_2 & \delta_2 \\
-\alpha_3 & \beta_3 & \gamma_3 & \delta_3 \\
-\alpha_4 & \beta_4 & \gamma_4 & \delta_4
-\end{bmatrix},
-\qquad
-\det(\mathbf{M}-\lambda\mathbf{I})
-= \lambda^4 - \operatorname{tr}(\mathbf{M})\lambda^3
-+ \sum_{i<j}\det(\mathbf{M}_{ij})\lambda^2
-- \sum_{i<j<k}\det(\mathbf{M}_{ijk})\lambda
-+ \det(\mathbf{M}) = 0.
+E = mc^2
 $$
 
 ## Sed do eiusmod tempor

@@ -83,19 +83,7 @@ erDiagram
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, hac consequat in leo pulvinar dui a adipiscing iaculis elit in et laborum id eu nam magna turpis amet quam sed faucibus nulla non velit in tortor a auctor. Orci vel euismod sit adipiscing in nisi tristique viverra habitant arcu eget sed lacus pellentesque iaculis risus eget justo elementum elit pretium vitae etiam tempor convallis vitae enim ac elementum habitant ut at laoreet. Amet aliquet morbi turpis turpis nibh orci sed non in elit morbi congue at eget erat ipsum tortor egestas posuere nostrud sapien ac tortor in. Nisl dolor congue arcu eget mauris tincidunt amet in proident est arcu curabitur amet laboris maecenas malesuada hendrerit orci in amet arcu eu. Leo eget nisl pellentesque maecenas diam diam convallis dui bibendum dignissim feugiat malesuada at mattis feugiat erat eu dictum consequat duis euismod et adipiscing massa in elementum eget semper sit adipiscing risus imperdiet amet id tortor. Et sapien purus at in viverra dignissim integer viverra egestas orci urna sed sem egestas in erat in non tempus in rutrum quis eros fames duis in. Sed varius volutpat dictum et accumsan do vitae sed pariatur nibh suspendisse varius congue curabitur ante orci dignissim in nunc a in eget. Elementum ut commodo tristique sagittis sagittis posuere euismod viverra aliquet sagittis sagittis consectetur aliquam cursus posuere volutpat velit purus habitant sapien quis sed nulla in tellus eu risus molestie sed ut tristique aliquet risus elit sem eu egestas. Elementum consequat enim at rhoncus orci ut aliquam sed odio aliquam venenatis scelerisque tortor fringilla tortor mauris orci donec id ipsum lorem turpis sit elit cursus interdum sit non nec at sed quis tempus arcu.
 
 $$
-\mathbf{M} =
-\begin{bmatrix}
-\alpha_1 & \beta_1 & \gamma_1 & \delta_1 \\
-\alpha_2 & \beta_2 & \gamma_2 & \delta_2 \\
-\alpha_3 & \beta_3 & \gamma_3 & \delta_3 \\
-\alpha_4 & \beta_4 & \gamma_4 & \delta_4
-\end{bmatrix},
-\qquad
-\det(\mathbf{M}-\lambda\mathbf{I})
-= \lambda^4 - \operatorname{tr}(\mathbf{M})\lambda^3
-+ \sum_{i<j}\det(\mathbf{M}_{ij})\lambda^2
-- \sum_{i<j<k}\det(\mathbf{M}_{ijk})\lambda
-+ \det(\mathbf{M}) = 0.
+a^2 + b^2 = c^2
 $$
 
 ## Ullamco laboris nisi
@@ -134,16 +122,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, auctor senectus in rhon
 ## Consectetur adipiscing elit
 
 $$
-\begin{aligned}
-\mathcal{L}(x, y, z)
-  &= \int_{-\infty}^{\infty} e^{-(x-t)^2} f(t, y, z)\,dt
-     + \sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}
-       \frac{\partial^n}{\partial x^n}\left(e^{-x^2/2}\right) \\
-  &= \lim_{N\to\infty}\sum_{k=1}^{N}
-     \left[\frac{a_k x^2 + b_k y^2 + c_k z^2}{1 + k^2}
-     + \frac{\sin(kx)\cos(ky)e^{-kz}}{k^3}\right]
-     + \iiint_{\Omega}\nabla\cdot\mathbf{F}(x,y,z)\,dV.
-\end{aligned}
+E = mc^2
 $$
 
 ## Sed do eiusmod tempor

@@ -21,19 +21,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, mi ultrices ac risus eu
 ## Consectetur adipiscing elit
 
 $$
-\mathbf{M} =
-\begin{bmatrix}
-\alpha_1 & \beta_1 & \gamma_1 & \delta_1 \\
-\alpha_2 & \beta_2 & \gamma_2 & \delta_2 \\
-\alpha_3 & \beta_3 & \gamma_3 & \delta_3 \\
-\alpha_4 & \beta_4 & \gamma_4 & \delta_4
-\end{bmatrix},
-\qquad
-\det(\mathbf{M}-\lambda\mathbf{I})
-= \lambda^4 - \operatorname{tr}(\mathbf{M})\lambda^3
-+ \sum_{i<j}\det(\mathbf{M}_{ij})\lambda^2
-- \sum_{i<j<k}\det(\mathbf{M}_{ijk})\lambda
-+ \det(\mathbf{M}) = 0.
+a^2 + b^2 = c^2
 $$
 
 ## Sed do eiusmod tempor
@@ -112,17 +100,7 @@ stateDiagram-v2
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, nulla facilisi auctor lorem volutpat felis hendrerit purus mi fugiat amet nibh sed nec diam quam quisque leo diam urna fermentum phasellus libero fusce. Egestas egestas eu amet enim quisque egestas condimentum egestas quis ullamcorper pellentesque suspendisse fames fermentum in iaculis quis nibh mollit proin turpis ipsum sed tortor sem morbi diam scelerisque faucibus vulputate at. Venenatis iaculis quam ultricies elementum a tincidunt at vestibulum aliquam at et exercitation nibh risus duis lectus facilisis in metus justo volutpat nisi scelerisque aenean volutpat pellentesque pretium. Facilisi feugiat eleifend ornare arcu lacinia dolor sed sodales volutpat volutpat diam nisi lacus tortor gravida ut tempor sapien quam dui non eu. In fugiat id morbi venenatis volutpat ac feugiat enim ante non mattis lacus dolor nisl massa risus facilisi quam velit augue sollicitudin lectus risus vitae tempus justo. Orci amet sodales eleifend nunc sodales dui in lectus feugiat velit egestas est incididunt orci velit consequat pellentesque est phasellus sagittis fusce habitasse egestas egestas volutpat amet id urna sagittis nulla ex tempor adipiscing pretium elementum. Porttitor nunc habitasse egestas enim semper interdum eget metus ut sed at quis vivamus ligula fermentum neque id condimentum curabitur venenatis massa urna justo arcu cursus nibh fermentum consectetur quam esse vitae a nibh euismod ac non. Leo eros in orci amet fringilla aliquet ac malesuada convallis justo est quis ultrices tortor tellus purus odio platea arcu sapien sit sem pellentesque vel risus ac orci a hac arcu nulla elit sed turpis eleifend. Nulla est consectetur tempor etiam vitae morbi aenean duis neque dolor tortor laborum cras in in tortor nunc non at viverra egestas at aenean enim euismod mattis.
 
 $$
-\begin{aligned}
-\oint_{\partial\Sigma}\mathbf{E}\cdot d\boldsymbol{\ell}
-  &= -\frac{d}{dt}\iint_{\Sigma}\mathbf{B}\cdot d\mathbf{S}, &
-\oint_{\partial\Sigma}\mathbf{B}\cdot d\boldsymbol{\ell}
-  &= \mu_0\iint_{\Sigma}\mathbf{J}\cdot d\mathbf{S}
-     + \mu_0\epsilon_0\frac{d}{dt}\iint_{\Sigma}\mathbf{E}\cdot d\mathbf{S}, \\
-\iint_{\partial V}\mathbf{E}\cdot d\mathbf{S}
-  &= \frac{1}{\epsilon_0}\iiint_V\rho\,dV, &
-\iint_{\partial V}\mathbf{B}\cdot d\mathbf{S}
-  &= 0.
-\end{aligned}
+E = mc^2
 $$
 
 ## Ullamco laboris nisi

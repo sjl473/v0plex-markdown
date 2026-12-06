@@ -23,19 +23,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, dictum cursus consequat
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, est nisl consectetur pellentesque donec consequat nulla sit augue mattis aliquet fermentum quisque maecenas ut quis in vel nisl imperdiet vulputate tincidunt erat at interdum sagittis ex morbi sit justo integer nisl lacus elementum est etiam. Euismod egestas sed arcu morbi senectus donec quam do dui id odio leo luctus viverra rhoncus at faucibus nulla diam id maecenas diam et in tristique egestas adipiscing ut duis ipsum morbi. Aliquet in consequat ut aliquam et dui mattis risus eu condimentum proin sed lectus ea eu cursus dictum amet sed veniam laoreet amet odio fermentum fringilla pretium blandit. Vel id mattis turpis aliquet amet cursus purus nulla lorem eu phasellus eu velit dui eu in sed et eros nunc massa maecenas facilisi at leo enim phasellus condimentum nec cras ultrices ornare turpis commodo augue a faucibus. Nunc turpis dictumst aliquam nam massa donec tincidunt tortor tempor cras eu at lectus lorem morbi vestibulum purus consequat laoreet condimentum porttitor. Egestas pellentesque ut adipiscing massa nunc ornare quis mi amet purus vel vestibulum elementum purus nec vel scelerisque tortor augue aliquam in morbi ac fringilla auctor enim neque. Amet mauris consequat id sagittis mi blandit purus sit proin neque sed turpis pellentesque mauris aliquet bibendum egestas sed in nibh aenean vitae euismod commodo etiam irure augue tristique risus. Eu bibendum venenatis aenean tellus pharetra sed eleifend ullamcorper pharetra euismod erat sit quis et sed et est ultrices orci quam felis est. Amet aliquip scelerisque sem mauris augue exercitation eu mauris nisl in morbi enim elementum nullam id egestas in interdum euismod neque non justo gravida tempus est vestibulum nunc sed egestas nulla a placerat egestas enim cras non.
 
 $$
-\mathbf{M} =
-\begin{bmatrix}
-\alpha_1 & \beta_1 & \gamma_1 & \delta_1 \\
-\alpha_2 & \beta_2 & \gamma_2 & \delta_2 \\
-\alpha_3 & \beta_3 & \gamma_3 & \delta_3 \\
-\alpha_4 & \beta_4 & \gamma_4 & \delta_4
-\end{bmatrix},
-\qquad
-\det(\mathbf{M}-\lambda\mathbf{I})
-= \lambda^4 - \operatorname{tr}(\mathbf{M})\lambda^3
-+ \sum_{i<j}\det(\mathbf{M}_{ij})\lambda^2
-- \sum_{i<j<k}\det(\mathbf{M}_{ijk})\lambda
-+ \det(\mathbf{M}) = 0.
+a^2 + b^2 = c^2
 $$
 
 ## Ullamco laboris nisi
@@ -50,11 +38,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, orci enim hendrerit sed
 
 ## Aliquip ex ea commodo
 
-![Lorem ipsum](../assets/architecture.svg)
+![Lorem ipsum](../../../assets/architecture.svg)
 
-![Dolor sit amet](../assets/workflow.svg)
+![Dolor sit amet](../../../assets/workflow.svg)
 
-![Consectetur elit](../assets/results.svg)
+![Consectetur elit](../../../assets/results.svg)
 
 ::::post
 :::left
@@ -66,11 +54,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, auctor feugiat consecte
 :::
 :::right
 
-![Lorem architecture](../assets/architecture.svg)
+![Lorem architecture](../../../assets/architecture.svg)
 
-![Lorem workflow](../assets/workflow.svg)
+![Lorem workflow](../../../assets/workflow.svg)
 
-![Lorem results](../assets/results.svg)
+![Lorem results](../../../assets/results.svg)
 
 :::
 ::::
@@ -87,16 +75,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, tellus mattis vulputate
 ## Consectetur adipiscing elit
 
 $$
-\begin{aligned}
-\mathcal{L}(x, y, z)
-  &= \int_{-\infty}^{\infty} e^{-(x-t)^2} f(t, y, z)\,dt
-     + \sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}
-       \frac{\partial^n}{\partial x^n}\left(e^{-x^2/2}\right) \\
-  &= \lim_{N\to\infty}\sum_{k=1}^{N}
-     \left[\frac{a_k x^2 + b_k y^2 + c_k z^2}{1 + k^2}
-     + \frac{\sin(kx)\cos(ky)e^{-kz}}{k^3}\right]
-     + \iiint_{\Omega}\nabla\cdot\mathbf{F}(x,y,z)\,dV.
-\end{aligned}
+E = mc^2
 $$
 
 ## Sed do eiusmod tempor

@@ -25,17 +25,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, orci enim hendrerit sed
 ## Consectetur adipiscing elit
 
 $$
-\begin{aligned}
-\oint_{\partial\Sigma}\mathbf{E}\cdot d\boldsymbol{\ell}
-  &= -\frac{d}{dt}\iint_{\Sigma}\mathbf{B}\cdot d\mathbf{S}, &
-\oint_{\partial\Sigma}\mathbf{B}\cdot d\boldsymbol{\ell}
-  &= \mu_0\iint_{\Sigma}\mathbf{J}\cdot d\mathbf{S}
-     + \mu_0\epsilon_0\frac{d}{dt}\iint_{\Sigma}\mathbf{E}\cdot d\mathbf{S}, \\
-\iint_{\partial V}\mathbf{E}\cdot d\mathbf{S}
-  &= \frac{1}{\epsilon_0}\iiint_V\rho\,dV, &
-\iint_{\partial V}\mathbf{B}\cdot d\mathbf{S}
-  &= 0.
-\end{aligned}
+a^2 + b^2 = c^2
 $$
 
 ## Sed do eiusmod tempor
@@ -115,16 +105,7 @@ stateDiagram-v2
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, semper egestas eu eget feugiat maecenas tempor id fringilla diam condimentum tortor ad sagittis velit id quis velit vestibulum nulla dignissim dignissim porttitor esse lectus justo nibh officia sit tellus arcu duis nec. Phasellus turpis leo faucibus eget massa vitae feugiat lacus fames non dignissim scelerisque tempor sapien lacus justo incididunt at purus arcu consequat urna non sem nunc tincidunt nam diam. Tellus ullamco enim pretium nisi augue ut lectus tristique adipiscing pretium pariatur odio porttitor ut cursus tortor quam nunc placerat ut mi in dui mi varius in. Egestas quam aliquam faucibus aliqua in semper proin orci consequat mauris nam pellentesque non elementum et sed veniam quam in lorem sit arcu et blandit. Egestas leo mi mollis sit in tincidunt ullamcorper mi justo laborum sed viverra purus ante eget cras volutpat orci risus aliquet et vitae sit convallis lacus at est id euismod. Nisi sed suspendisse at massa nulla integer sed auctor diam commodo tortor fugiat feugiat sem sit vulputate tincidunt nisi integer risus quam non egestas non elit. Ante ante nisl urna proin aliquet ut nulla nam sodales nisl elementum aliquet facilisi condimentum sit quisque mattis praesent sed lacus placerat donec at vel lectus at ullamco nibh lorem aenean proin turpis eget sagittis nibh. Sagittis senectus pariatur adipiscing purus viverra blandit risus tortor at nibh at quam pellentesque quam morbi deserunt tortor ultricies imperdiet gravida rutrum ultrices. Quis ullamcorper tincidunt tellus egestas consequat pariatur bibendum sit donec fames euismod convallis sed cras tristique urna faucibus sed nibh in hac in tellus faucibus non vitae ac vitae dictum erat velit molestie eget tincidunt amet dignissim.
 
 $$
-\begin{aligned}
-\mathcal{L}(x, y, z)
-  &= \int_{-\infty}^{\infty} e^{-(x-t)^2} f(t, y, z)\,dt
-     + \sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}
-       \frac{\partial^n}{\partial x^n}\left(e^{-x^2/2}\right) \\
-  &= \lim_{N\to\infty}\sum_{k=1}^{N}
-     \left[\frac{a_k x^2 + b_k y^2 + c_k z^2}{1 + k^2}
-     + \frac{\sin(kx)\cos(ky)e^{-kz}}{k^3}\right]
-     + \iiint_{\Omega}\nabla\cdot\mathbf{F}(x,y,z)\,dV.
-\end{aligned}
+E = mc^2
 $$
 
 ## Ullamco laboris nisi
@@ -157,19 +138,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, ut erat condimentum ele
 | Dolore magna aliqua | 13 | 23 | 33 | 43 | 53 | 63 |
 
 $$
-\mathbf{M} =
-\begin{bmatrix}
-\alpha_1 & \beta_1 & \gamma_1 & \delta_1 \\
-\alpha_2 & \beta_2 & \gamma_2 & \delta_2 \\
-\alpha_3 & \beta_3 & \gamma_3 & \delta_3 \\
-\alpha_4 & \beta_4 & \gamma_4 & \delta_4
-\end{bmatrix},
-\qquad
-\det(\mathbf{M}-\lambda\mathbf{I})
-= \lambda^4 - \operatorname{tr}(\mathbf{M})\lambda^3
-+ \sum_{i<j}\det(\mathbf{M}_{ij})\lambda^2
-- \sum_{i<j<k}\det(\mathbf{M}_{ijk})\lambda
-+ \det(\mathbf{M}) = 0.
+x_n = x_0 + nd
 $$
 
 ## Lorem ipsum dolor sit amet

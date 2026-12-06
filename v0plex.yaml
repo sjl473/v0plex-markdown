@@ -3,35 +3,47 @@ categories:
     name: "Lorem metadata laboratory"
     path: "content/metadata"
     articles:
-      - path: "git.md"
+      - path: "dates/git.md"
         tags: ["Lorem", "Metadata", "Git", "Front Matter"]
-      - path: "default.md"
+      - path: "dates/default.md"
         tags: ["Lorem", "Metadata", "Default", "Front Matter"]
-      - path: "omitted.md"
+      - path: "dates/omitted.md"
         tags: ["Lorem", "Metadata", "Omitted", "Front Matter"]
-      - path: "manual.md"
+      - path: "authors/manual.md"
         tags: ["Lorem", "Metadata", "Manual", "Authors"]
   vmd_examples:
     name: "Lorem syntax compendium"
     path: "content/vmd-examples"
     articles:
-      - path: "technical-guide.md"
+      - path: "guides/technical-guide.md"
         tags: ["Lorem", "VMD", "Guide", "Longform", "Reference"]
-      - path: "research-report.md"
+      - path: "guides/research-report.md"
         tags: ["Lorem", "VMD", "Research", "Mathematics", "Longform"]
-      - path: "nested-handbook.md"
+      - path: "compositions/nested-handbook.md"
         tags: ["Lorem", "VMD", "Handbook", "Callouts", "Composition"]
-      - path: "blockquotes-and-references.md"
+      - path: "compositions/blockquotes-and-references.md"
         tags: ["Lorem", "VMD", "References", "Blockquotes", "Links"]
-      - path: "mermaid-diagrams.md"
+      - path: "media/diagrams/mermaid-diagrams.md"
         tags: ["Lorem", "VMD", "Mermaid", "Diagrams", "Visualization"]
-      - path: "image-gallery.md"
+      - path: "media/galleries/image-gallery.md"
         tags: ["Lorem", "VMD", "Images", "Gallery", "Post Layout"]
-      - path: "table-showcase.md"
-        tags: ["Lorem", "VMD", "Tables", "Alignment", "Data"]
+      - path: "tables/table-showcase.md"
+        tags: ["Lorem", "VMD", "Tables", "Tablevmd", "Tablegridvmd"]
+      - path: "tables/plain/basic.md"
+        tags: ["Lorem", "Tables", "Tablevmd", "Basic"]
+      - path: "tables/plain/catalog.md"
+        tags: ["Lorem", "Tables", "Tablevmd", "Catalog"]
+      - path: "tables/plain/records.md"
+        tags: ["Lorem", "Tables", "Tablevmd", "Pagination"]
+      - path: "tables/grid/alignment.md"
+        tags: ["Lorem", "Tables", "Tablegridvmd", "Alignment"]
+      - path: "tables/grid/formatting.md"
+        tags: ["Lorem", "Tables", "Tablegridvmd", "Formatting"]
+      - path: "tables/grid/wide.md"
+        tags: ["Lorem", "Tables", "Tablegridvmd", "Wide"]
   diagnostics:
     name: "Lorem compile diagnostics"
     path: "content/diagnostics"
     articles:
-      - path: "compile-error.md"
+      - path: "markdown/table/compile-error.md"
         tags: ["Lorem", "Diagnostics", "Compile Error", "Invalid Syntax", "Recovery"]
