@@ -19,6 +19,16 @@ categories:
         tags: ["Lorem", "VMD", "Guide", "Longform", "Reference"]
       - path: "guides/research-report.md"
         tags: ["Lorem", "VMD", "Research", "Mathematics", "Longform"]
+      - path: "code/web/client-languages.md"
+        tags: ["Lorem", "Code", "TypeScript", "JavaScript", "JSX", "TSX"]
+      - path: "code/backend/general-purpose.md"
+        tags: ["Lorem", "Code", "Python", "Java", "Go"]
+      - path: "code/systems/native-languages.md"
+        tags: ["Lorem", "Code", "Rust", "C", "C++", "C#"]
+      - path: "code/systems/mobile-languages.md"
+        tags: ["Lorem", "Code", "Swift", "Kotlin", "Mobile"]
+      - path: "code/data/query-and-config.md"
+        tags: ["Lorem", "Code", "Bash", "SQL", "JSON", "CSS", "Markdown"]
       - path: "compositions/nested-handbook.md"
         tags: ["Lorem", "VMD", "Handbook", "Callouts", "Composition"]
       - path: "compositions/blockquotes-and-references.md"
