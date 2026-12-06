@@ -1,0 +1,74 @@
+name: Build v0plex and deploy GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "**/*.md"
+      - "v0plex.yaml"
+      - "content/assets/**"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: v0plex-github-pages
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out Markdown with full Git history
+        uses: actions/checkout@v4
+        with:
+          path: content
+          fetch-depth: 0
+
+      - name: Download the latest v0plex compiler
+        uses: actions/checkout@v4
+        with:
+          repository: sjl473/v0plex
+          ref: main
+          path: v0plex
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.34.9
+          run_install: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: pnpm
+          cache-dependency-path: v0plex/pnpm-lock.yaml
+
+      - name: Install v0plex dependencies
+        working-directory: v0plex
+        run: pnpm install --frozen-lockfile
+
+      - name: Compile all categories and the frontpage
+        working-directory: v0plex
+        env:
+          CONTENT_SOURCE: local-folder
+          LOCAL_FOLDER_PATH: ${{ github.workspace }}/content
+        run: pnpm run export
+
+      - name: Verify the frontpage export
+        run: test -f v0plex/gh-page-output/index.html
+
+      - name: Deploy to sjl473.github.io
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          # Add a PAT with Contents: Read and write access to sjl473/sjl473.github.io
+          # as this repository's PAGES_DEPLOY_TOKEN Actions secret.
+          personal_token: ${{ secrets.PAGES_DEPLOY_TOKEN }}
+          external_repository: sjl473/sjl473.github.io
+          publish_branch: main
+          publish_dir: v0plex/gh-page-output
+          commit_message: "Deploy v0plex from v0plex-markdown@${{ github.sha }}"
