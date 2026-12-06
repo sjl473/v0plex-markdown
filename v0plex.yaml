@@ -1,13 +1,37 @@
 categories:
   metadata:
-    name: "Git metadata examples"
+    name: "Lorem metadata laboratory"
     path: "content/metadata"
     articles:
       - path: "git.md"
-        tags: ["Metadata", "Git"]
+        tags: ["Lorem", "Metadata", "Git", "Front Matter"]
       - path: "default.md"
-        tags: ["Metadata", "Default"]
+        tags: ["Lorem", "Metadata", "Default", "Front Matter"]
       - path: "omitted.md"
-        tags: ["Metadata", "Omitted"]
+        tags: ["Lorem", "Metadata", "Omitted", "Front Matter"]
       - path: "manual.md"
-        tags: ["Metadata", "Manual"]
+        tags: ["Lorem", "Metadata", "Manual", "Authors"]
+  vmd_examples:
+    name: "Lorem syntax compendium"
+    path: "content/vmd-examples"
+    articles:
+      - path: "technical-guide.md"
+        tags: ["Lorem", "VMD", "Guide", "Longform", "Reference"]
+      - path: "research-report.md"
+        tags: ["Lorem", "VMD", "Research", "Mathematics", "Longform"]
+      - path: "nested-handbook.md"
+        tags: ["Lorem", "VMD", "Handbook", "Callouts", "Composition"]
+      - path: "blockquotes-and-references.md"
+        tags: ["Lorem", "VMD", "References", "Blockquotes", "Links"]
+      - path: "mermaid-diagrams.md"
+        tags: ["Lorem", "VMD", "Mermaid", "Diagrams", "Visualization"]
+      - path: "image-gallery.md"
+        tags: ["Lorem", "VMD", "Images", "Gallery", "Post Layout"]
+      - path: "table-showcase.md"
+        tags: ["Lorem", "VMD", "Tables", "Alignment", "Data"]
+  diagnostics:
+    name: "Lorem compile diagnostics"
+    path: "content/diagnostics"
+    articles:
+      - path: "compile-error.md"
+        tags: ["Lorem", "Diagnostics", "Compile Error", "Invalid Syntax", "Recovery"]
