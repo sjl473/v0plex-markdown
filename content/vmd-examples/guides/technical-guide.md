@@ -20,6 +20,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, mi ultrices ac risus eu
 
 ## Consectetur adipiscing elit
 
+---
+
 $$
 a^2 + b^2 = c^2
 $$
@@ -51,6 +53,8 @@ sequenceDiagram
   Note over L,A: Lorem ipsum dolor sit amet consectetur adipiscing elit
   A-->>L: Sunt in culpa qui officia deserunt mollit anim
 ```
+
+---
 
 ## Incididunt ut labore
 
