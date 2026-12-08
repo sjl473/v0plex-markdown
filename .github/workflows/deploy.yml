@@ -10,6 +10,9 @@ on:
       - "content/assets/**"
       - ".github/workflows/deploy.yml"
   workflow_dispatch:
+  repository_dispatch:
+    types:
+      - v0plex-main-updated
 
 permissions:
   contents: read
