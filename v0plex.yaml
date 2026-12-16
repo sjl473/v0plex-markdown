@@ -33,6 +33,8 @@ categories:
         tags: ["Lorem", "VMD", "Handbook", "Callouts", "Composition"]
       - path: "compositions/blockquotes-and-references.md"
         tags: ["Lorem", "VMD", "References", "Blockquotes", "Links"]
+      - path: "compositions/citations-and-reference-links.md"
+        tags: ["VMD", "GFM", "Footnotes", "Reference Links", "Citations"]
       - path: "media/diagrams/mermaid-diagrams.md"
         tags: ["Lorem", "VMD", "Mermaid", "Diagrams", "Visualization"]
       - path: "media/galleries/image-gallery.md"
