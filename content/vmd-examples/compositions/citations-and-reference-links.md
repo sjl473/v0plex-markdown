@@ -9,7 +9,7 @@ authors: git
 
 Markdown was originally created by John Gruber in 2004.[^markdown] Today, technical writers often work with the [CommonMark specification][CommonMark] and [GitHub Flavored Markdown] rather than relying on implementation-specific behavior.
 
-This page uses real documents as citations and destinations. Select a superscript number to jump to its note, then use the return arrow to come back to the exact reference.
+This page uses real documents as citations and destinations. Select a bracketed reference number to jump to its note, then use the return arrow to come back to the exact reference.
 
 ## Reusable reference links
 
